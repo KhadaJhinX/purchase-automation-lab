@@ -1,0 +1,8 @@
+# 只跑标准库，不需要 pip install
+#
+#   aliyun_sniper.py  → argparse / json / os / re / shutil / subprocess / sys / time /
+#                        urllib / concurrent.futures / datetime
+#   aliyun_ui.js      → Node 内置 fetch + WebSocket（要求 Node >= 22）
+#
+# 所以这个文件故意留空：`./run.sh` 不做任何安装步骤。
+# 如果哪天要用第三方库（比如解析 HTML），再加到这里并给 run.sh 加一个 setup 分支。

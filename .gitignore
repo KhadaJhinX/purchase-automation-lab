@@ -1,0 +1,11 @@
+cookies.json
+*.cookies
+state/
+logs/
+.pydeps/
+__pycache__/
+*.pyc
+*.log
+.env
+secrets*
+samples/req.txt
